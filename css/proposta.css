@@ -91,3 +91,13 @@ p { margin: 0 0 1em; }
   .lead { font-size: 16px; }
 }
 @media print { body * { display: none !important; } }
+/* O mundo está a mudar */
+.shift { background: #fff; padding: clamp(64px, 9vw, 120px) clamp(16px, 4vw, 48px); border-bottom: 1px solid var(--line); }
+.shift__in { max-width: 1184px; margin: 0 auto; }
+.shift h2 span { color: var(--red); }
+.trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 34px; border-top: 2px solid var(--ink); }
+.trust > div { padding: 22px 24px 4px 0; }
+.trust > div + div { padding-left: 24px; border-left: 1px solid var(--line); }
+.trust b { font: 900 30px/1 var(--d); font-stretch: 75%; text-transform: uppercase; letter-spacing: -.02em; display: block; margin-bottom: 10px; }
+.trust p { color: var(--muted); font-size: 15px; }
+@media (max-width: 900px) { .trust { grid-template-columns: 1fr; } .trust > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
